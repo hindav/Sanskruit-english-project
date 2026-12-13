@@ -1,0 +1,222 @@
+{
+  "bge-small-en (Zero-Shot)": {
+    "en_to_sa": {
+      "recall@1": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.0030864197530864196,
+      "mrr@10": 0.0005144032921810699,
+      "ndcg@10": 0.00109940489848155,
+      "raw_norm_mean": 1.0,
+      "raw_norm_std": 3.472993270747793e-08,
+      "positive_cosine_mean": 0.4816059172153473,
+      "positive_cosine_std": 0.05456238612532616,
+      "negative_cosine_mean": 0.4805099666118622,
+      "negative_cosine_std": 0.055661045014858246,
+      "alignment_gap": 0.0010959506034851074
+    },
+    "sa_to_en": {
+      "recall@1": 0.0,
+      "recall@5": 0.0,
+      "recall@10": 0.009259259259259259,
+      "mrr@10": 0.000925925925925926,
+      "ndcg@10": 0.0026765261696100728,
+      "raw_norm_mean": 1.0,
+      "raw_norm_std": 3.6724859597825343e-08,
+      "positive_cosine_mean": 0.4543733298778534,
+      "positive_cosine_std": 0.06071574240922928,
+      "negative_cosine_mean": 0.4545955955982208,
+      "negative_cosine_std": 0.06217966973781586,
+      "alignment_gap": -0.00022226572036743164
+    },
+    "mixed_to_bilingual": {
+      "recall@1": 0.4783950617283951,
+      "recall@5": 0.6388888888888888,
+      "recall@10": 0.6944444444444444,
+      "mrr@10": 0.5461236037624927,
+      "ndcg@10": 0.5816791966029325,
+      "raw_norm_mean": 1.0,
+      "raw_norm_std": 3.1588449189712264e-08,
+      "positive_cosine_mean": 0.690588116645813,
+      "positive_cosine_std": 0.05960802361369133,
+      "negative_cosine_mean": 0.5906904339790344,
+      "negative_cosine_std": 0.05416126549243927,
+      "alignment_gap": 0.09989768266677856
+    }
+  },
+  "mE5-small (Zero-Shot)": {
+    "en_to_sa": {
+      "recall@1": 0.16049382716049382,
+      "recall@5": 0.3148148148148148,
+      "recall@10": 0.36419753086419754,
+      "mrr@10": 0.2215314520870076,
+      "ndcg@10": 0.2555556593032796,
+      "raw_norm_mean": 1.0,
+      "raw_norm_std": 2.9432092318870673e-08,
+      "positive_cosine_mean": 0.8155969977378845,
+      "positive_cosine_std": 0.047149237245321274,
+      "negative_cosine_mean": 0.7915291786193848,
+      "negative_cosine_std": 0.0360521525144577,
+      "alignment_gap": 0.024067819118499756
+    },
+    "sa_to_en": {
+      "recall@1": 0.1574074074074074,
+      "recall@5": 0.32407407407407407,
+      "recall@10": 0.4166666666666667,
+      "mrr@10": 0.22777042915931808,
+      "ndcg@10": 0.2720949598013381,
+      "raw_norm_mean": 1.0,
+      "raw_norm_std": 3.3931435439171764e-08,
+      "positive_cosine_mean": 0.8684534430503845,
+      "positive_cosine_std": 0.023384328931570053,
+      "negative_cosine_mean": 0.8256562352180481,
+      "negative_cosine_std": 0.023322537541389465,
+      "alignment_gap": 0.042797207832336426
+    },
+    "mixed_to_bilingual": {
+      "recall@1": 0.4691358024691358,
+      "recall@5": 0.6728395061728395,
+      "recall@10": 0.7746913580246914,
+      "mrr@10": 0.5675031844013325,
+      "ndcg@10": 0.6170443844789666,
+      "raw_norm_mean": 1.0,
+      "raw_norm_std": 2.9802322387695312e-08,
+      "positive_cosine_mean": 0.8449890613555908,
+      "positive_cosine_std": 0.020086724311113358,
+      "negative_cosine_mean": 0.8090763092041016,
+      "negative_cosine_std": 0.01994200423359871,
+      "alignment_gap": 0.03591275215148926
+    }
+  },
+  "mE5-small (MNRL Pairs)": {
+    "en_to_sa": {
+      "recall@1": 0.35185185185185186,
+      "recall@5": 0.5339506172839507,
+      "recall@10": 0.5987654320987654,
+      "mrr@10": 0.43038163825200854,
+      "ndcg@10": 0.47077973592415584,
+      "raw_norm_mean": 1.0,
+      "raw_norm_std": 2.9617785557434217e-08,
+      "positive_cosine_mean": 0.34500160813331604,
+      "positive_cosine_std": 0.1670403629541397,
+      "negative_cosine_mean": 0.06520573049783707,
+      "negative_cosine_std": 0.10755234211683273,
+      "alignment_gap": 0.279795877635479
+    },
+    "sa_to_en": {
+      "recall@1": 0.6759259259259259,
+      "recall@5": 0.8703703703703703,
+      "recall@10": 0.9074074074074074,
+      "mrr@10": 0.761225014697237,
+      "ndcg@10": 0.796928902119111,
+      "raw_norm_mean": 1.0,
+      "raw_norm_std": 2.564975432051142e-08,
+      "positive_cosine_mean": 0.658490002155304,
+      "positive_cosine_std": 0.08084900677204132,
+      "negative_cosine_mean": 0.34590449929237366,
+      "negative_cosine_std": 0.092893585562706,
+      "alignment_gap": 0.3125855028629303
+    },
+    "mixed_to_bilingual": {
+      "recall@1": 0.7438271604938271,
+      "recall@5": 0.8827160493827161,
+      "recall@10": 0.9259259259259259,
+      "mrr@10": 0.8055494317068392,
+      "ndcg@10": 0.8346361199998015,
+      "raw_norm_mean": 1.0,
+      "raw_norm_std": 3.261320458136652e-08,
+      "positive_cosine_mean": 0.38931694626808167,
+      "positive_cosine_std": 0.12136320769786835,
+      "negative_cosine_mean": 0.0020963656716048717,
+      "negative_cosine_std": 0.09705772250890732,
+      "alignment_gap": 0.3872205805964768
+    }
+  },
+  "mE5-small (MNRL + HardNeg)": {
+    "en_to_sa": {
+      "recall@1": 0.36419753086419754,
+      "recall@5": 0.5401234567901234,
+      "recall@10": 0.6080246913580247,
+      "mrr@10": 0.43926366843033504,
+      "ndcg@10": 0.4795524445475341,
+      "raw_norm_mean": 1.0,
+      "raw_norm_std": 2.9432092318870673e-08,
+      "positive_cosine_mean": 0.36534249782562256,
+      "positive_cosine_std": 0.16881315410137177,
+      "negative_cosine_mean": 0.07643729448318481,
+      "negative_cosine_std": 0.11178823560476303,
+      "alignment_gap": 0.28890520334243774
+    },
+    "sa_to_en": {
+      "recall@1": 0.6574074074074074,
+      "recall@5": 0.8518518518518519,
+      "recall@10": 0.9166666666666666,
+      "mrr@10": 0.7462301587301587,
+      "ndcg@10": 0.7875708031389307,
+      "raw_norm_mean": 1.0,
+      "raw_norm_std": 2.9802322387695312e-08,
+      "positive_cosine_mean": 0.6621181964874268,
+      "positive_cosine_std": 0.09075096994638443,
+      "negative_cosine_mean": 0.30015453696250916,
+      "negative_cosine_std": 0.10975027084350586,
+      "alignment_gap": 0.3619636595249176
+    },
+    "mixed_to_bilingual": {
+      "recall@1": 0.7469135802469136,
+      "recall@5": 0.8858024691358025,
+      "recall@10": 0.9166666666666666,
+      "mrr@10": 0.803123162845385,
+      "ndcg@10": 0.8306406688095875,
+      "raw_norm_mean": 1.0,
+      "raw_norm_std": 2.88678467796899e-08,
+      "positive_cosine_mean": 0.4025575518608093,
+      "positive_cosine_std": 0.12264782190322876,
+      "negative_cosine_mean": 0.0010900404304265976,
+      "negative_cosine_std": 0.10165910422801971,
+      "alignment_gap": 0.40146751143038273
+    }
+  },
+  "mE5-small (Triplet Cosine)": {
+    "en_to_sa": {
+      "recall@1": 0.24074074074074073,
+      "recall@5": 0.4382716049382716,
+      "recall@10": 0.5339506172839507,
+      "mrr@10": 0.3248297570056829,
+      "ndcg@10": 0.37431790862953995,
+      "raw_norm_mean": 1.0,
+      "raw_norm_std": 3.088639388693082e-08,
+      "positive_cosine_mean": 0.36256012320518494,
+      "positive_cosine_std": 0.19001415371894836,
+      "negative_cosine_mean": 0.044195499271154404,
+      "negative_cosine_std": 0.15686723589897156,
+      "alignment_gap": 0.31836462393403053
+    },
+    "sa_to_en": {
+      "recall@1": 0.4537037037037037,
+      "recall@5": 0.7314814814814815,
+      "recall@10": 0.7962962962962963,
+      "mrr@10": 0.5632311875367431,
+      "ndcg@10": 0.619729197603798,
+      "raw_norm_mean": 1.0,
+      "raw_norm_std": 4.175477741341638e-08,
+      "positive_cosine_mean": 0.5162834525108337,
+      "positive_cosine_std": 0.14041170477867126,
+      "negative_cosine_mean": 0.03954305499792099,
+      "negative_cosine_std": 0.17468267679214478,
+      "alignment_gap": 0.47674039751291275
+    },
+    "mixed_to_bilingual": {
+      "recall@1": 0.6111111111111112,
+      "recall@5": 0.7839506172839507,
+      "recall@10": 0.8487654320987654,
+      "mrr@10": 0.6835893102096806,
+      "ndcg@10": 0.7229913980110099,
+      "raw_norm_mean": 1.0,
+      "raw_norm_std": 2.848547353551112e-08,
+      "positive_cosine_mean": 0.4328582286834717,
+      "positive_cosine_std": 0.1454300433397293,
+      "negative_cosine_mean": -0.0019267480820417404,
+      "negative_cosine_std": 0.13536854088306427,
+      "alignment_gap": 0.4347849767655134
+    }
+  }
+}

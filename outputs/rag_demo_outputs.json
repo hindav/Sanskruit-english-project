@@ -1,0 +1,122 @@
+[
+  {
+    "query": "What does this verse say about performing duty without attachment to karma or results?",
+    "top_hits": [
+      {
+        "verse_id": "3.8",
+        "score": 0.5189,
+        "sanskrit": "नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः ।शरीरयात्रापि च ते न प्रसिद्ध्येदकर्मणः ।",
+        "english": "Therefore, do you perform your allotted duty, because action is indeed better than inaction; and even the maintenance of your body would not be possible without action."
+      },
+      {
+        "verse_id": "3.19",
+        "score": 0.4875,
+        "sanskrit": "तस्मादसक्तः सततं कार्यं कर्म समाचर ।असक्तो ह्याचरन्कर्म परमाप्नोति पूरुषः ।",
+        "english": "Therefore, go on efficiently doing your duty without attachment. Doing work without attachment man attains the Supreme."
+      },
+      {
+        "verse_id": "18.60",
+        "score": 0.48,
+        "sanskrit": "स्वभावजेन कौन्तेय निबद्धः स्वेन कर्मणा ।कर्तुं नेच्छसि यन्मोहात्करिष्यस्यवशोपि तत् ।",
+        "english": "That action too which you are not willing to undertake through ignorance,—bound by your own duty born of your nature, you will helplessly perform."
+      }
+    ],
+    "grounded_answer": "Based on Bhagavad Gita 3.8 (cosine=0.519): Therefore, do you perform your allotted duty, because action is indeed better than inaction; and even the maintenance of your body would not be possible without action.\nOriginal Sanskrit: नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः ।शरीरयात्रापि च ते न प्रसिद्ध्येदकर्मणः ।\nIAST: niyataṃ kuru karma tvaṃ karma jyāyo hyakarmaṇaḥ |śarīrayātrāpi ca te na prasiddhyedakarmaṇaḥ |\nRelated supporting verses: 3.19, 18.60"
+  },
+  {
+    "query": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन",
+    "top_hits": [
+      {
+        "verse_id": "2.47",
+        "score": 0.4369,
+        "sanskrit": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ।",
+        "english": "Your right is to work only, but never to the fruit thereof. Be not instrumental in making your actions bear fruit, nor let your attachment to be inaction."
+      },
+      {
+        "verse_id": "4.14",
+        "score": 0.4129,
+        "sanskrit": "न मां कर्माणि लिम्पन्ति न मे कर्मफले स्पृहा ।इति मां योऽभिजानाति कर्मभिर्न स बध्यते ।",
+        "english": "Since I have no craving for the fruit of actions; actions do not contaminate Me, Even he who thus knows Me in reality is not bound by actions."
+      },
+      {
+        "verse_id": "3.22",
+        "score": 0.3007,
+        "sanskrit": "न मे पार्थास्ति कर्तव्यं त्रिषु लोकेषु किञ्चन ।नानवाप्तमवाप्तव्यं वर्त एव च कर्मणि ।",
+        "english": "Arjuna, there is nothing in all the three worlds that ought to be done by me, nor is there anything unattained that is worth attaining; yet I engage in action."
+      }
+    ],
+    "grounded_answer": "Based on Bhagavad Gita 2.47 (cosine=0.437): Your right is to work only, but never to the fruit thereof. Be not instrumental in making your actions bear fruit, nor let your attachment to be inaction.\nOriginal Sanskrit: कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ।\nIAST: karmaṇyevādhikāraste mā phaleṣu kadācana |mā karmaphalaheturbhūrmā te saṅgo'stvakarmaṇi |\nRelated supporting verses: 4.14, 3.22"
+  },
+  {
+    "query": "karmanye vadhikaraste ma phaleshu kadachana",
+    "top_hits": [
+      {
+        "verse_id": "2.47",
+        "score": 0.3271,
+        "sanskrit": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ।",
+        "english": "Your right is to work only, but never to the fruit thereof. Be not instrumental in making your actions bear fruit, nor let your attachment to be inaction."
+      },
+      {
+        "verse_id": "18.23",
+        "score": 0.3161,
+        "sanskrit": "नियतं सङ्गरहितमरागद्वेषतः कृतम् ।अफलप्रेप्सुना कर्म यत्तत्सात्त्विकमुच्यते ।",
+        "english": "That action which is ordained by the scriptures and is not accompanied by the sense of doership, and has been done without any partiality or prejudice by one who seeks no return, is called Sattvika."
+      },
+      {
+        "verse_id": "18.11",
+        "score": 0.2777,
+        "sanskrit": "न हि देहभृता शक्यं त्यक्तुं कर्माण्यशेषतः ।यस्तु कर्मफलत्यागी स त्यागीत्यभिधीयते ।",
+        "english": "Since all actions cannot be given up in their entirety by anyone possessing a body, he alone who renounces the fruit of actions is called a man of renunciation."
+      }
+    ],
+    "grounded_answer": "Based on Bhagavad Gita 2.47 (cosine=0.327): Your right is to work only, but never to the fruit thereof. Be not instrumental in making your actions bear fruit, nor let your attachment to be inaction.\nOriginal Sanskrit: कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ।\nIAST: karmaṇyevādhikāraste mā phaleṣu kadācana |mā karmaphalaheturbhūrmā te saṅgo'stvakarmaṇi |\nRelated supporting verses: 18.23, 18.11"
+  },
+  {
+    "query": "How can a restless mind be controlled through practice and detachment?",
+    "top_hits": [
+      {
+        "verse_id": "2.61",
+        "score": 0.3942,
+        "sanskrit": "तानि सर्वाणि संयम्य युक्त आसीत मत्परः ।वशे हि यस्येन्द्रियाणि तस्य प्रज्ञा प्रतिष्ठिता ।",
+        "english": "Having restrained all the senses, he should sit with his mind fixed on Me, devoted and controlling his senses; for the man who has his senses under control, his wisdom is firmly established."
+      },
+      {
+        "verse_id": "6.35",
+        "score": 0.3726,
+        "sanskrit": "श्रीभगवानुवाच ।असंशयं महाबाहो मनो दुर्निग्रहं चलम् ।अभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते ।",
+        "english": "Shree Bhagavan said: The mind is restless no doubt; and difficult to curb, Arjuna; but it can be brought under control by repeated practiceand by the exercise of dispassion, O son of Kunti."
+      },
+      {
+        "verse_id": "6.26",
+        "score": 0.3597,
+        "sanskrit": "यतो यतो निश्चरति मनश्चञ्चलमस्थिरम् ।ततस्ततो नियम्यैतदात्मन्येव वशं नयेत् ।",
+        "english": "Drawing back the restless and fidgety mind from all those objects after which it runs, he should repeatedly fix it on God."
+      }
+    ],
+    "grounded_answer": "Based on Bhagavad Gita 2.61 (cosine=0.394): Having restrained all the senses, he should sit with his mind fixed on Me, devoted and controlling his senses; for the man who has his senses under control, his wisdom is firmly established.\nOriginal Sanskrit: तानि सर्वाणि संयम्य युक्त आसीत मत्परः ।वशे हि यस्येन्द्रियाणि तस्य प्रज्ञा प्रतिष्ठिता ।\nIAST: tāni sarvāṇi saṃyamya yukta āsīta matparaḥ |vaśe hi yasyendriyāṇi tasya prajñā pratiṣṭhitā |\nRelated supporting verses: 6.35, 6.26"
+  },
+  {
+    "query": "Whenever dharma declines and adharma rises, what happens?",
+    "top_hits": [
+      {
+        "verse_id": "4.7",
+        "score": 0.4261,
+        "sanskrit": "यदा यदा हि धर्मस्य ग्लानिर्भवति भारत ।अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम् ।",
+        "english": "Arjuna, whenever righteousness is on the decline, and unrighteousness is in the ascendant, then I body Myself forth."
+      },
+      {
+        "verse_id": "1.40",
+        "score": 0.348,
+        "sanskrit": "कुलक्षये प्रणश्यन्ति कुलधर्माः सनातनाः ।धर्मे नष्टे कुलं कृत्स्नमधर्मोऽभिभवत्युत ।",
+        "english": "Age-long family traditions disappear with the destruction of a family; and virtue having been lost, vice takes hold of the entire race."
+      },
+      {
+        "verse_id": "9.3",
+        "score": 0.3068,
+        "sanskrit": "अश्रद्दधानाः पुरुषा धर्मस्यास्य परन्तप ।अप्राप्य मां निवर्तन्ते मृत्युसंसारवर्त्मनि ।",
+        "english": "O Arjuna, those who have no faith in this dharma, O conqueror of enemies, they do not attain Me, but return to the cycle of birth and death."
+      }
+    ],
+    "grounded_answer": "Based on Bhagavad Gita 4.7 (cosine=0.426): Arjuna, whenever righteousness is on the decline, and unrighteousness is in the ascendant, then I body Myself forth.\nOriginal Sanskrit: यदा यदा हि धर्मस्य ग्लानिर्भवति भारत ।अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम् ।\nIAST: yadā yadā hi dharmasya glānirbhavati bhārata |abhyutthānamadharmasya tadātmānaṃ sṛjāmyaham |\nRelated supporting verses: 1.40, 9.3"
+  }
+]

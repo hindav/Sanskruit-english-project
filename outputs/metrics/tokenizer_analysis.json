@@ -1,0 +1,197 @@
+{
+  "metrics": {
+    "BAAI/bge-small-en-v1.5": {
+      "sanskrit": {
+        "mean_tokens": 41.355,
+        "fertility_tokens_per_word": 4.196876216104157,
+        "chars_per_token": 2.358665728631864,
+        "unk_rate_pct": 5.83968081247733
+      },
+      "iast": {
+        "mean_tokens": 36.635,
+        "fertility_tokens_per_word": 3.798317467254967,
+        "chars_per_token": 2.582456244074498,
+        "unk_rate_pct": 0.0
+      },
+      "ascii_roman": {
+        "mean_tokens": 35.14,
+        "fertility_tokens_per_word": 4.098563395754573,
+        "chars_per_token": 2.677691242690659,
+        "unk_rate_pct": 0.0
+      },
+      "english": {
+        "mean_tokens": 37.14,
+        "fertility_tokens_per_word": 1.3649224639875508,
+        "chars_per_token": 4.32278719529746,
+        "unk_rate_pct": 0.0
+      }
+    },
+    "intfloat/multilingual-e5-small": {
+      "sanskrit": {
+        "mean_tokens": 32.995,
+        "fertility_tokens_per_word": 3.4255701626804567,
+        "chars_per_token": 2.6309038901302553,
+        "unk_rate_pct": 0.0
+      },
+      "iast": {
+        "mean_tokens": 42.21,
+        "fertility_tokens_per_word": 4.3797009485612435,
+        "chars_per_token": 2.2496868928869707,
+        "unk_rate_pct": 0.02369106846718787
+      },
+      "ascii_roman": {
+        "mean_tokens": 30.655,
+        "fertility_tokens_per_word": 3.5709769825762474,
+        "chars_per_token": 3.0745198929126087,
+        "unk_rate_pct": 0.0
+      },
+      "english": {
+        "mean_tokens": 41.35,
+        "fertility_tokens_per_word": 1.5219611825182664,
+        "chars_per_token": 3.8714420491974977,
+        "unk_rate_pct": 0.0
+      }
+    }
+  },
+  "token_examples": {
+    "devanagari_compound": {
+      "BAAI/bge-small-en-v1.5": [
+        "क",
+        "##र",
+        "##म",
+        "##ण",
+        "##य",
+        "##व",
+        "##ा",
+        "##ध",
+        "##ि",
+        "##क",
+        "##ा",
+        "##र",
+        "##स",
+        "##त",
+        "म",
+        "##ा",
+        "[UNK]",
+        "क",
+        "##द",
+        "##ा",
+        "##च",
+        "##न"
+      ],
+      "intfloat/multilingual-e5-small": [
+        "▁कर्म",
+        "ण्य",
+        "े",
+        "व",
+        "ाधिकार",
+        "स्ते",
+        "▁मा",
+        "▁फल",
+        "ेषु",
+        "▁क",
+        "दा",
+        "चन"
+      ]
+    },
+    "iast_compound": {
+      "BAAI/bge-small-en-v1.5": [
+        "karma",
+        "##ny",
+        "eva",
+        "##dhi",
+        "##kara",
+        "##s",
+        "te",
+        "ma",
+        "ph",
+        "##ales",
+        "##u",
+        "ka",
+        "##da",
+        "##cana"
+      ],
+      "intfloat/multilingual-e5-small": [
+        "▁karma",
+        "ṇ",
+        "y",
+        "▁e",
+        "vā",
+        "dhi",
+        "kār",
+        "as",
+        "▁te",
+        "▁mā",
+        "▁pha",
+        "le",
+        "ṣ",
+        "u",
+        "▁kad",
+        "ā",
+        "cana"
+      ]
+    },
+    "ascii_query": {
+      "BAAI/bge-small-en-v1.5": [
+        "karma",
+        "##ny",
+        "##e",
+        "va",
+        "##dhi",
+        "##kara",
+        "##ste",
+        "ma",
+        "ph",
+        "##ales",
+        "##hu",
+        "ka",
+        "##da",
+        "##chan",
+        "##a"
+      ],
+      "intfloat/multilingual-e5-small": [
+        "▁karma",
+        "nye",
+        "▁va",
+        "dhi",
+        "kara",
+        "ste",
+        "▁ma",
+        "▁pha",
+        "les",
+        "hu",
+        "▁kada",
+        "chana"
+      ]
+    },
+    "english_meaning": {
+      "BAAI/bge-small-en-v1.5": [
+        "you",
+        "have",
+        "a",
+        "right",
+        "to",
+        "perform",
+        "your",
+        "prescribed",
+        "duty",
+        "only"
+      ],
+      "intfloat/multilingual-e5-small": [
+        "▁You",
+        "▁have",
+        "▁a",
+        "▁right",
+        "▁to",
+        "▁perform",
+        "▁your",
+        "▁pre",
+        "scribe",
+        "d",
+        "▁du",
+        "ty",
+        "▁only"
+      ]
+    }
+  }
+}

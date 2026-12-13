@@ -1,0 +1,331 @@
+{
+  "tasks": {
+    "en_to_sa": {
+      "num_queries": 324,
+      "num_improved_rank": 196,
+      "top_improved_examples": [
+        {
+          "query_id": "qa_2.25_1",
+          "query_text": "In Chapter 2, Verse 25, what does it mean when Krishna calls the soul 'avyakta', or unmanifest?",
+          "gold_verse_id": "2.25",
+          "baseline_rank": 589,
+          "finetuned_rank": 1,
+          "rank_improvement": 588,
+          "predicted_top1_verse_id": "2.25",
+          "failure_category": "Resolved"
+        },
+        {
+          "query_id": "qa_1.16_1",
+          "query_text": "What are the names of the conches blown by Nakula and Sahadeva?",
+          "gold_verse_id": "1.16",
+          "baseline_rank": 500,
+          "finetuned_rank": 5,
+          "rank_improvement": 495,
+          "predicted_top1_verse_id": "10.26",
+          "failure_category": "Cross-Lingual Semantic / Compound Sandhi Gap"
+        },
+        {
+          "query_id": "qa_3.32_0",
+          "query_text": "In Chapter 3, Verse 32, who is speaking about people who do not follow 'My teaching' and what is the significance of this perspective?",
+          "gold_verse_id": "3.32",
+          "baseline_rank": 431,
+          "finetuned_rank": 1,
+          "rank_improvement": 430,
+          "predicted_top1_verse_id": "3.32",
+          "failure_category": "Resolved"
+        },
+        {
+          "query_id": "qa_9.32_1",
+          "query_text": "What does Krishna imply by saying even those of 'vile birth' can attain the supreme goal?",
+          "gold_verse_id": "9.32",
+          "baseline_rank": 415,
+          "finetuned_rank": 3,
+          "rank_improvement": 412,
+          "predicted_top1_verse_id": "4.30",
+          "failure_category": "Cross-Lingual Semantic / Compound Sandhi Gap"
+        },
+        {
+          "query_id": "qa_1.9_1",
+          "query_text": "What does Duryodhana say about the skills of the warriors in this verse?",
+          "gold_verse_id": "1.9",
+          "baseline_rank": 389,
+          "finetuned_rank": 1,
+          "rank_improvement": 388,
+          "predicted_top1_verse_id": "1.9",
+          "failure_category": "Resolved"
+        }
+      ],
+      "worst_failure_cases": [
+        {
+          "query_id": "qa_13.25_1",
+          "query_text": "What does it mean to 'cross the ocean of mundane existence in the shape of death'?",
+          "gold_verse_id": "13.25",
+          "baseline_rank": 106,
+          "finetuned_rank": 667,
+          "rank_improvement": -561,
+          "predicted_top1_verse_id": "14.20",
+          "failure_category": "Cross-Lingual Semantic / Compound Sandhi Gap"
+        },
+        {
+          "query_id": "qa_11.35_0",
+          "query_text": "In Chapter 11, Verse 35, who is speaking and what is he describing?",
+          "gold_verse_id": "11.35",
+          "baseline_rank": 11,
+          "finetuned_rank": 651,
+          "rank_improvement": -640,
+          "predicted_top1_verse_id": "16.11",
+          "failure_category": "Cross-Lingual Semantic / Compound Sandhi Gap"
+        },
+        {
+          "query_id": "qa_13.25_0",
+          "query_text": "In Chapter 13, Verse 25, who are referred to as 'other dull witted persons'?",
+          "gold_verse_id": "13.25",
+          "baseline_rank": 246,
+          "finetuned_rank": 629,
+          "rank_improvement": -383,
+          "predicted_top1_verse_id": "17.5",
+          "failure_category": "Cross-Lingual Semantic / Compound Sandhi Gap"
+        },
+        {
+          "query_id": "qa_13.13_0",
+          "query_text": "In Chapter 13, Verse 13, what does it mean that it has hands and feet on all sides?",
+          "gold_verse_id": "13.13",
+          "baseline_rank": 318,
+          "finetuned_rank": 605,
+          "rank_improvement": -287,
+          "predicted_top1_verse_id": "13.14",
+          "failure_category": "Cross-Lingual Semantic / Compound Sandhi Gap"
+        },
+        {
+          "query_id": "qa_9.9_0",
+          "query_text": "who is Arjuna being addressed by in this teaching on Arjuna?",
+          "gold_verse_id": "9.9",
+          "baseline_rank": 641,
+          "finetuned_rank": 542,
+          "rank_improvement": 99,
+          "predicted_top1_verse_id": "10.1",
+          "failure_category": "Cross-Lingual Semantic / Compound Sandhi Gap"
+        }
+      ],
+      "regressions_count": 89
+    },
+    "sa_to_en": {
+      "num_queries": 108,
+      "num_improved_rank": 85,
+      "top_improved_examples": [
+        {
+          "query_id": "sa_1.15",
+          "query_text": "पाञ्चजन्यं हृषीकेशो देवदत्तं धनञ्जयः ।पौण्ड्रं दध्मौ महाशङ्खं भीमकर्मा वृकोदरः ।",
+          "gold_verse_id": "1.15",
+          "baseline_rank": 319,
+          "finetuned_rank": 3,
+          "rank_improvement": 316,
+          "predicted_top1_verse_id": "2.4",
+          "failure_category": "Cross-Lingual Semantic / Compound Sandhi Gap"
+        },
+        {
+          "query_id": "sa_18.43",
+          "query_text": "शौर्यं तेजो धृतिर्दाक्ष्यं युद्धे चाप्यपलायनम् ।दानमीश्वरभावश्च क्षात्रं कर्म स्वभावजम् ।",
+          "gold_verse_id": "18.43",
+          "baseline_rank": 303,
+          "finetuned_rank": 5,
+          "rank_improvement": 298,
+          "predicted_top1_verse_id": "2.37",
+          "failure_category": "Cross-Lingual Semantic / Compound Sandhi Gap"
+        },
+        {
+          "query_id": "sa_17.15",
+          "query_text": "अनुद्वेगकरं वाक्यं सत्यं प्रियहितं च यत् ।स्वाध्यायाभ्यसनं चैव वाङ्मयं तप उच्यते ।",
+          "gold_verse_id": "17.15",
+          "baseline_rank": 224,
+          "finetuned_rank": 4,
+          "rank_improvement": 220,
+          "predicted_top1_verse_id": "18.64",
+          "failure_category": "Cross-Lingual Semantic / Compound Sandhi Gap"
+        },
+        {
+          "query_id": "sa_6.13",
+          "query_text": "समं कायशिरोग्रीवं धारयन्नचलं स्थिरः ।सम्प्रेक्ष्य नासिकाग्रं स्वं दिशश्चानवलोकयन् ।",
+          "gold_verse_id": "6.13",
+          "baseline_rank": 192,
+          "finetuned_rank": 1,
+          "rank_improvement": 191,
+          "predicted_top1_verse_id": "6.13",
+          "failure_category": "Resolved"
+        },
+        {
+          "query_id": "sa_4.32",
+          "query_text": "एवं बहुविधा यज्ञा वितता ब्रह्मणो मुखे ।कर्मजान्विद्धि तान्सर्वानेवं ज्ञात्वा विमोक्ष्यसे ।",
+          "gold_verse_id": "4.32",
+          "baseline_rank": 182,
+          "finetuned_rank": 1,
+          "rank_improvement": 181,
+          "predicted_top1_verse_id": "4.32",
+          "failure_category": "Resolved"
+        }
+      ],
+      "worst_failure_cases": [
+        {
+          "query_id": "sa_13.17",
+          "query_text": "अविभक्तं च भूतेषु विभक्तमिव च स्थितम् ।भूतभर्तृ च तज्ज्ञेयं ग्रसिष्णु प्रभविष्णु च ।",
+          "gold_verse_id": "13.17",
+          "baseline_rank": 454,
+          "finetuned_rank": 191,
+          "rank_improvement": 263,
+          "predicted_top1_verse_id": "5.26",
+          "failure_category": "Cross-Lingual Semantic / Compound Sandhi Gap"
+        },
+        {
+          "query_id": "sa_7.7",
+          "query_text": "मत्तः परतरं नान्यत्किञ्चिदस्ति धनञ्जय ।मयि सर्वमिदं प्रोतं सूत्रे मणिगणा इव ।",
+          "gold_verse_id": "7.7",
+          "baseline_rank": 157,
+          "finetuned_rank": 106,
+          "rank_improvement": 51,
+          "predicted_top1_verse_id": "11.55",
+          "failure_category": "Cross-Lingual Semantic / Compound Sandhi Gap"
+        },
+        {
+          "query_id": "sa_10.7",
+          "query_text": "एतां विभूतिं योगं च मम यो वेत्ति तत्त्वतः ।सोऽविकम्पेन योगेन युज्यते नात्र संशयः ।",
+          "gold_verse_id": "10.7",
+          "baseline_rank": 37,
+          "finetuned_rank": 95,
+          "rank_improvement": -58,
+          "predicted_top1_verse_id": "12.11",
+          "failure_category": "Cross-Lingual Semantic / Compound Sandhi Gap"
+        },
+        {
+          "query_id": "sa_16.15",
+          "query_text": "आढ्योऽभिजनवानस्मि कोऽन्योऽस्ति सदृशो मया ।यक्ष्ये दास्यामि मोदिष्य इत्यज्ञानविमोहिताः ।",
+          "gold_verse_id": "16.15",
+          "baseline_rank": 142,
+          "finetuned_rank": 90,
+          "rank_improvement": 52,
+          "predicted_top1_verse_id": "9.29",
+          "failure_category": "Cross-Lingual Semantic / Compound Sandhi Gap"
+        },
+        {
+          "query_id": "sa_11.3",
+          "query_text": "एवमेतद्यथात्थ त्वमात्मानं परमेश्वर ।द्रष्टुमिच्छामि ते रूपमैश्वरं पुरुषोत्तम ।",
+          "gold_verse_id": "11.3",
+          "baseline_rank": 6,
+          "finetuned_rank": 89,
+          "rank_improvement": -83,
+          "predicted_top1_verse_id": "11.4",
+          "failure_category": "Cross-Lingual Semantic / Compound Sandhi Gap"
+        }
+      ],
+      "regressions_count": 8
+    },
+    "mixed_to_bilingual": {
+      "num_queries": 324,
+      "num_improved_rank": 124,
+      "top_improved_examples": [
+        {
+          "query_id": "qa_18.36_0",
+          "query_text": "In Chapter 18, Verse 36, who does Krishna address as 'Bharatarshabha'?",
+          "gold_verse_id": "18.36",
+          "baseline_rank": 373,
+          "finetuned_rank": 1,
+          "rank_improvement": 372,
+          "predicted_top1_verse_id": "18.36",
+          "failure_category": "Resolved"
+        },
+        {
+          "query_id": "qa_11.3_0",
+          "query_text": "In Chapter 11, Verse 3, what does Arjuna wish to see?",
+          "gold_verse_id": "11.3",
+          "baseline_rank": 197,
+          "finetuned_rank": 1,
+          "rank_improvement": 196,
+          "predicted_top1_verse_id": "11.3",
+          "failure_category": "Resolved"
+        },
+        {
+          "query_id": "qa_2.38_0",
+          "query_text": "In Chapter 2, Verse 38, what pairs of opposites does Krishna mention to Arjuna before urging him to fight?",
+          "gold_verse_id": "2.38",
+          "baseline_rank": 170,
+          "finetuned_rank": 1,
+          "rank_improvement": 169,
+          "predicted_top1_verse_id": "2.38",
+          "failure_category": "Resolved"
+        },
+        {
+          "query_id": "rom_5.8",
+          "query_text": "naiva kincitkaromiti yukto manyeta tattvavit pashyanshrinvansprishanjighrannashnangacchansvapanshvasan",
+          "gold_verse_id": "5.8",
+          "baseline_rank": 98,
+          "finetuned_rank": 1,
+          "rank_improvement": 97,
+          "predicted_top1_verse_id": "5.8",
+          "failure_category": "Resolved"
+        },
+        {
+          "query_id": "rom_6.7",
+          "query_text": "jitatmanah prashantasya paramatma samahitah shitoshnasukhaduhkheshu tatha",
+          "gold_verse_id": "6.7",
+          "baseline_rank": 96,
+          "finetuned_rank": 1,
+          "rank_improvement": 95,
+          "predicted_top1_verse_id": "6.7",
+          "failure_category": "Resolved"
+        }
+      ],
+      "worst_failure_cases": [
+        {
+          "query_id": "qa_13.25_1",
+          "query_text": "What does it mean to 'cross the ocean of mundane existence in the shape of death'?",
+          "gold_verse_id": "13.25",
+          "baseline_rank": 328,
+          "finetuned_rank": 529,
+          "rank_improvement": -201,
+          "predicted_top1_verse_id": "11.29",
+          "failure_category": "Cross-Lingual Semantic / Compound Sandhi Gap"
+        },
+        {
+          "query_id": "qa_9.9_0",
+          "query_text": "who is Arjuna being addressed by in this teaching on Arjuna?",
+          "gold_verse_id": "9.9",
+          "baseline_rank": 93,
+          "finetuned_rank": 467,
+          "rank_improvement": -374,
+          "predicted_top1_verse_id": "10.1",
+          "failure_category": "Lexical Distractor / Shared Philosophical Terms"
+        },
+        {
+          "query_id": "qa_13.13_1",
+          "query_text": "What is the significance of the divine having eyes, head, and mouth in all directions?",
+          "gold_verse_id": "13.13",
+          "baseline_rank": 375,
+          "finetuned_rank": 397,
+          "rank_improvement": -22,
+          "predicted_top1_verse_id": "11.23",
+          "failure_category": "Cross-Lingual Semantic / Compound Sandhi Gap"
+        },
+        {
+          "query_id": "qa_13.17_1",
+          "query_text": "How can the concept of 'beyond darkness' be understood in a practical sense?",
+          "gold_verse_id": "13.17",
+          "baseline_rank": 30,
+          "finetuned_rank": 282,
+          "rank_improvement": -252,
+          "predicted_top1_verse_id": "14.2",
+          "failure_category": "Cross-Lingual Semantic / Compound Sandhi Gap"
+        },
+        {
+          "query_id": "qa_13.17_0",
+          "query_text": "what does it mean when the verse says 'the light of all lights'?",
+          "gold_verse_id": "13.17",
+          "baseline_rank": 108,
+          "finetuned_rank": 230,
+          "rank_improvement": -122,
+          "predicted_top1_verse_id": "13.18",
+          "failure_category": "Lexical Distractor / Shared Philosophical Terms"
+        }
+      ],
+      "regressions_count": 84
+    }
+  }
+}

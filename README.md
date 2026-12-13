@@ -61,5 +61,10 @@ python -m src.evaluate --models m_e5_small_mnrl_pairs m_e5_small_mnrl_triplets m
 
 # 6. Run Mini RAG / Hybrid Search demo
 python -m src.rag_demo --model_path outputs/models/m_e5_small_mnrl_triplets --hybrid
+
+# 7. Export interactive dashboard JSON & launch visual website
+python -m src.export_web_data
+python -m web.server
+# Open http://127.0.0.1:8000 in your browser (or upload submission_outputs.zip in the UI)
 ```
 "# Sanskruit-english-project" 
