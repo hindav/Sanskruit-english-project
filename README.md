@@ -33,7 +33,6 @@ Fine-tuning `intfloat/multilingual-e5-small` via contrastive learning (`Multiple
 4. Upload the repository zip (or `git clone` it) into `/content/` and run all cells top to bottom (~15–20 minutes total).
 5. Download the generated `submission_outputs.zip` (metrics, plots, sample RAG outputs, dataset summary).
 
-See [STEP_BY_STEP_GUIDE.md](STEP_BY_STEP_GUIDE.md) for exact cell-by-cell instructions.
 
 ## Quick Start (CLI / Local or Colab Terminal)
 
