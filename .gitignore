@@ -1,0 +1,10 @@
+(
+echo __pycache__/
+echo *.py[cod]
+echo .venv/
+echo venv/
+echo .env
+echo .ipynb_checkpoints/
+echo models/
+echo data/
+)
